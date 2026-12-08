@@ -7059,3 +7059,4 @@
 {"id": "20261208-carmakers-brace-for-another-chip-shortage-as-ai", "relevance": 1, "topics": ["compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-08T02:43:31Z"}
 {"id": "20261208-nvidia-s-25m-donation-to-white-house-ballroom-be", "relevance": 2, "topics": ["policy", "compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-08T02:43:31Z"}
 {"id": "20261208-the-red-flags-openai-ignored-before-a-mass-schoo", "relevance": 2, "topics": ["moderation", "legal"], "frames": {"individual": 3, "unreliable": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-08T02:43:31Z"}
+{"id": "20261208-ai-demand-drives-china-trade-surplus-to-record-h", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-08T07:55:49Z"}
