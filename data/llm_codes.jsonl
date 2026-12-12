@@ -7146,3 +7146,4 @@
 {"id": "20261211-the-morning-risk-report-nvidia-reworks-overseas", "relevance": 1, "topics": ["markets"], "frames": {"bubble": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-12T06:17:08Z"}
 {"id": "20261211-u-s-stocks-mixed-as-major-indexes-slide-for-the", "relevance": 1, "topics": ["markets"], "frames": {"bubble": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-12T06:17:08Z"}
 {"id": "20261211-what-mamdani-s-amazon-bill-means-for-america-s-l", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-12T06:17:08Z"}
+{"id": "20261212-after-spacex-tesla-merger-talks-fail-musk-s-bigg", "relevance": 1, "topics": ["deals", "markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-12T12:02:18Z"}
