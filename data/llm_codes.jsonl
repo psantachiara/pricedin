@@ -7204,3 +7204,6 @@
 {"id": "20261216-the-chinese-military-has-developed-an-insatiable", "relevance": 2, "topics": ["compute", "policy"], "frames": {"security": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T06:14:40Z"}
 {"id": "20261216-the-real-ai-job-destroyer-isn-t-mass-layoffs-but", "relevance": 2, "topics": ["labour"], "frames": {"displacement": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T06:14:40Z"}
 {"id": "20261216-the-key-questions-lutnick-could-face-over-nvidia", "relevance": 2, "topics": ["policy", "compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T06:14:40Z"}
+{"id": "20261216-deepfake-among-100-new-ai-terms-developed-for-bs", "relevance": 2, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T10:02:27Z"}
+{"id": "20261216-nvidia-s-jensen-huang-admits-to-more-affairs-wit", "relevance": 1, "topics": ["governance"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T10:02:27Z"}
+{"id": "20261216-u-s-treasury-yields-little-changed-as-inflation", "relevance": 1, "topics": ["markets"], "frames": {"bubble": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T10:02:27Z"}
