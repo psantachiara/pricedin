@@ -7224,3 +7224,7 @@
 {"id": "20261216-the-dollar-is-on-an-ai-fueled-bull-run", "relevance": 2, "topics": ["markets", "compute"], "frames": {"capability": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T21:31:40Z"}
 {"id": "20261216-they-were-laid-off-in-the-ai-boom-but-they-re-st", "relevance": 2, "topics": ["labour"], "frames": {"displacement": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T21:31:40Z"}
 {"id": "20261216-three-things-i-learned-living-with-ai-devices", "relevance": 2, "topics": ["product"], "frames": {"capability": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-16T21:31:40Z"}
+{"id": "20261215-five-tech-predictions-for-2026-which-came-true-a", "relevance": 2, "topics": ["other", "compute", "labour"], "frames": {"environment": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-17T02:46:47Z"}
+{"id": "20261216-u-s-stocks-rise-after-tech-deals-ease-ai-fears", "relevance": 2, "topics": ["markets", "deals"], "frames": {"bubble": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-17T02:46:47Z"}
+{"id": "20261217-how-mamdani-s-amazon-delivery-bill-could-reverbe", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-17T02:46:47Z"}
+{"id": "20261217-nvidia-boss-huang-admitted-more-sexual-encounter", "relevance": 1, "topics": ["governance"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-17T02:46:47Z"}
