@@ -7330,3 +7330,6 @@
 {"id": "20261223-tech-media-telecom-roundup-market-talk", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-23T19:26:29Z"}
 {"id": "20261223-the-era-of-cheap-tech-is-over-ai-is-only-part-of", "relevance": 1, "topics": ["compute", "markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-23T19:26:29Z"}
 {"id": "20261223-wall-street-banks-are-cashing-in-on-the-wild-swi", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-23T19:26:29Z"}
+{"id": "20261223-u-s-stocks-rise-as-ai-optimism-returns", "relevance": 2, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T02:57:58Z"}
+{"id": "20261224-amazon-made-one-of-the-year-s-buzziest-movies-th", "relevance": 1, "topics": ["governance"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T02:57:58Z"}
+{"id": "20261224-sk-hynix-to-begin-next-year-with-10-billion-ai-b", "relevance": 2, "topics": ["deals", "compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T02:57:58Z"}
