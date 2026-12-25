@@ -7341,3 +7341,6 @@
 {"id": "20261224-meta-to-appeal-dutch-ban-on-smartglasses-sale", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T19:22:54Z"}
 {"id": "20261224-sale-of-meta-smart-glasses-banned-in-netherlands", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T19:22:54Z"}
 {"id": "20261224-us-china-trade-truce-extended-amid-chip-law-tens", "relevance": 2, "topics": ["policy", "compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-24T19:22:54Z"}
+{"id": "20261224-the-bizarre-wedding-where-ai-agents-kissed-dance", "relevance": 2, "topics": ["model", "other"], "frames": {"unreliable": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
+{"id": "20261224-artificial-offers-real-drama", "relevance": 2, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
+{"id": "20261225-how-apple-beat-its-rivals-during-a-turbulent-yea", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
