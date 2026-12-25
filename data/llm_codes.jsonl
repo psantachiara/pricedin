@@ -7344,3 +7344,5 @@
 {"id": "20261224-the-bizarre-wedding-where-ai-agents-kissed-dance", "relevance": 2, "topics": ["model", "other"], "frames": {"unreliable": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
 {"id": "20261224-artificial-offers-real-drama", "relevance": 2, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
 {"id": "20261225-how-apple-beat-its-rivals-during-a-turbulent-yea", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
+{"id": "20261225-openai-s-rogue-model-must-do-better-just-like-me", "relevance": 2, "topics": ["other"], "frames": {"unreliable": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T19:09:00Z"}
+{"id": "20261225-pope-leo-laments-darkness-of-wars-and-warns-of-a", "relevance": 1, "topics": ["other"], "frames": {"societal": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T19:09:00Z"}
