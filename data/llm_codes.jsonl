@@ -7346,3 +7346,6 @@
 {"id": "20261225-how-apple-beat-its-rivals-during-a-turbulent-yea", "relevance": 1, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T02:48:52Z"}
 {"id": "20261225-openai-s-rogue-model-must-do-better-just-like-me", "relevance": 2, "topics": ["other"], "frames": {"unreliable": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T19:09:00Z"}
 {"id": "20261225-pope-leo-laments-darkness-of-wars-and-warns-of-a", "relevance": 1, "topics": ["other"], "frames": {"societal": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-25T19:09:00Z"}
+{"id": "20261226-german-voice-actors-who-fear-being-dubbed-out-of", "relevance": 2, "topics": ["labour"], "frames": {"displacement": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-26T02:36:55Z"}
+{"id": "20261226-north-korea-s-hackers-used-american-ai-to-steal", "relevance": 2, "topics": ["other"], "frames": {"security": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-26T02:36:55Z"}
+{"id": "20261226-the-man-trying-to-save-ai-founders-with-sword-fi", "relevance": 1, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-26T02:36:55Z"}
