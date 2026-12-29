@@ -7368,3 +7368,6 @@
 {"id": "20261228-indian-courts-have-more-than-50-million-pending", "relevance": 2, "topics": ["product"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-28T23:07:04Z"}
 {"id": "20261228-singapore-charges-megaspeed-over-transfer-of-ser", "relevance": 2, "topics": ["compute", "legal"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-28T23:07:04Z"}
 {"id": "20261228-singapore-becomes-first-country-to-charge-megasp", "relevance": 2, "topics": ["compute", "legal"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-28T23:07:04Z"}
+{"id": "20261229-a-new-breed-of-firms-is-encroaching-on-private-e", "relevance": 1, "topics": ["deals"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-29T04:26:18Z"}
+{"id": "20261229-ai-is-so-good-at-math-that-i-solved-a-problem-no", "relevance": 2, "topics": ["model"], "frames": {"capability": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-29T04:26:18Z"}
+{"id": "20261229-ohio-state-s-risky-bet-on-an-ai-first-education", "relevance": 2, "topics": ["product", "labour"], "frames": {"unreliable": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-29T04:26:18Z"}
