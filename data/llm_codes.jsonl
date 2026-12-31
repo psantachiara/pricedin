@@ -7398,3 +7398,7 @@
 {"id": "20261230-nrg-energy-plans-3-2-billion-gas-plant-for-hyper", "relevance": 2, "topics": ["deals", "compute"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-30T20:02:00Z"}
 {"id": "20261230-the-cheap-smartphone-is-dead", "relevance": 2, "topics": ["compute", "markets"], "frames": {"capability": 1}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-30T20:02:00Z"}
 {"id": "20261230-trump-as-christ-and-a-robot-kicking-a-child-seve", "relevance": 2, "topics": ["other"], "frames": {"unreliable": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-30T20:02:00Z"}
+{"id": "20261231-judge-rejects-google-meta-and-tiktok-bid-to-bloc", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
+{"id": "20261231-tech-that-will-change-your-life-in-2027", "relevance": 2, "topics": ["product"], "frames": {"capability": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
+{"id": "20261231-turbulence-in-the-ai-trade-has-barely-dented-wal", "relevance": 2, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
+{"id": "20261231-u-s-urges-faster-exit-from-older-encryption-afte", "relevance": 2, "topics": ["policy", "other"], "frames": {"capability": 2, "security": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
