@@ -7402,3 +7402,7 @@
 {"id": "20261231-tech-that-will-change-your-life-in-2027", "relevance": 2, "topics": ["product"], "frames": {"capability": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
 {"id": "20261231-turbulence-in-the-ai-trade-has-barely-dented-wal", "relevance": 2, "topics": ["markets"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
 {"id": "20261231-u-s-urges-faster-exit-from-older-encryption-afte", "relevance": 2, "topics": ["policy", "other"], "frames": {"capability": 2, "security": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T03:01:33Z"}
+{"id": "20261231-cuban-president-vows-never-to-kneel-before-the-e", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T20:21:41Z"}
+{"id": "20261231-faa-inks-deal-for-stake-in-ai-technology-contrac", "relevance": 2, "topics": ["deals", "governance"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T20:21:41Z"}
+{"id": "20261231-google-treated-consent-as-a-speed-bump-in-the-ai", "relevance": 2, "topics": ["legal", "product"], "frames": {"appropriation": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T20:21:41Z"}
+{"id": "20261231-meta-google-tiktok-lose-bid-to-block-california", "relevance": 0, "topics": [], "frames": {}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2026-12-31T20:21:41Z"}
