@@ -71,6 +71,16 @@ def month_starts(start, end):
     return out
 
 
+def unpublished_archive(body):
+    """True when a refusal came from the storage bucket behind the Archive
+    API rather than from the Times itself, which is what a monthly file that
+    does not exist yet looks like: the request falls through to the bucket and
+    is refused as an anonymous caller. Nothing to do with the key."""
+    text = (body or "").lower()
+    return "storage.objects.get" in text or (
+        "accessdenied" in text and "storage.googleapis.com" in text)
+
+
 class Refused(SystemExit):
     """A 401 or 403 that survived every retry, carrying what the service said.
 
@@ -104,9 +114,14 @@ def get(url, params, pause, tries=5):
             # body tells them apart, so retry first -- a refusal that clears
             # on a later attempt was never about the key -- and quote what the
             # service actually said when it does not clear.
-            if attempt < tries - 1:
-                continue
             detail = " ".join((response.text or "").split())
+            # A month the archive has not published is refused the same way
+            # every time, so retrying only burns the backoff: five attempts at
+            # this pacing is 403 seconds, close to seven minutes, for an answer
+            # that will not change. Give up on that one at once. Every other
+            # refusal may be a throttle that clears, and those still retry.
+            if attempt < tries - 1 and not unpublished_archive(detail):
+                continue
             raise Refused(
                 f"{url} refused the key ({response.status_code}). Check the key is "
                 f"right and, for the Times, that the Archive API is enabled for it."
@@ -167,9 +182,7 @@ def from_nyt(start, end, key):
             payload = get(NYT_ARCHIVE.format(year=year, month=month),
                           {"api-key": key}, NYT_PAUSE)
         except Refused as exc:
-            body = exc.body.lower()
-            unpublished = "storage.objects.get" in body or (
-                "accessdenied" in body and "storage.googleapis.com" in body)
+            unpublished = unpublished_archive(exc.body)
             if not (unpublished or in_progress):
                 raise
             why = ("the archive has not published it yet"
