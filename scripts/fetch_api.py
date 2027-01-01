@@ -71,6 +71,19 @@ def month_starts(start, end):
     return out
 
 
+class Refused(SystemExit):
+    """A 401 or 403 that survived every retry, carrying what the service said.
+
+    A SystemExit, so a caller that does not look at it still stops the run
+    with the message, exactly as before.
+    """
+
+    def __init__(self, message, status=None, body=""):
+        super().__init__(message)
+        self.status = status
+        self.body = body
+
+
 def get(url, params, pause, tries=5):
     """One request, retried on throttling and server trouble."""
     for attempt in range(tries):
@@ -93,11 +106,13 @@ def get(url, params, pause, tries=5):
             # service actually said when it does not clear.
             if attempt < tries - 1:
                 continue
-            detail = " ".join((response.text or "").split())[:300]
-            raise SystemExit(
+            detail = " ".join((response.text or "").split())
+            raise Refused(
                 f"{url} refused the key ({response.status_code}). Check the key is "
                 f"right and, for the Times, that the Archive API is enabled for it."
-                + (f"\nThe service said: {detail}" if detail else "")
+                + (f"\nThe service said: {detail[:300]}" if detail else ""),
+                status=response.status_code,
+                body=detail[:1000],
             )
         response.raise_for_status()
         return response.json()
@@ -128,22 +143,39 @@ def from_nyt(start, end, key):
     print(f"NYT: {len(months)} month(s) to read, one request each.", flush=True)
     now = datetime.now(timezone.utc)
     for n, (year, month) in enumerate(months, 1):
-        # The month in progress is the one the archive may not have built
-        # yet, and a month it has not built is refused rather than returned
-        # empty. That is not a reason to fail the run and take the prices and
-        # everything else down with it: the range is recomputed every run, so
-        # a month skipped today is read in full as soon as it exists. A past
-        # month refused is a different matter and still stops the run, since
-        # that really does mean the key or its access has gone.
+        # A month the archive has not published is refused rather than
+        # returned empty, and that is not a reason to fail the run and take
+        # the prices, the other feeds and the commit down with it: the range
+        # is recomputed every run, so a month skipped today is read in full as
+        # soon as it appears.
+        #
+        # Which month it is does not identify the case. The file for a month
+        # is published some days AFTER the month closes, so the month that has
+        # just ended is refused exactly like the one still running -- a rule
+        # about the current month alone breaks at every new year and new
+        # month, which is what happened on 2027-01-01.
+        #
+        # The body does identify it. These files are served from a storage
+        # bucket, and before one exists the request falls through to the
+        # bucket, which refuses an anonymous caller: an AccessDenied about
+        # storage.objects.get, nothing to do with the key. A key that has
+        # genuinely gone is refused by the Times itself and says something
+        # quite different, so it still stops the run. The month-in-progress
+        # test stays as a fallback for a refusal that arrives with no body.
         in_progress = (year, month) == (now.year, now.month)
         try:
             payload = get(NYT_ARCHIVE.format(year=year, month=month),
                           {"api-key": key}, NYT_PAUSE)
-        except SystemExit:
-            if not in_progress:
+        except Refused as exc:
+            body = exc.body.lower()
+            unpublished = "storage.objects.get" in body or (
+                "accessdenied" in body and "storage.googleapis.com" in body)
+            if not (unpublished or in_progress):
                 raise
-            print(f" [{n}/{len(months)}] {year}-{month:02d} not served yet; "
-                  f"skipping the month in progress.", flush=True)
+            why = ("the archive has not published it yet"
+                   if unpublished else "it is the month in progress")
+            print(f" [{n}/{len(months)}] {year}-{month:02d} skipped: {why}."
+                  f" It will be read in full once it appears.", flush=True)
             continue
         docs = (payload.get("response") or {}).get("docs") or []
         kept = 0
