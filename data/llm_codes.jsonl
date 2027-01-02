@@ -7418,3 +7418,4 @@
 {"id": "20270101-virginia-governor-declares-state-of-emergency-to", "relevance": 2, "topics": ["policy"], "frames": {"security": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2027-01-01T20:39:58Z"}
 {"id": "20270101-sunshine-saturday-britons-holiday-plans-clouded", "relevance": 1, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2027-01-01T20:39:58Z"}
 {"id": "20270101-we-demand-accountability-how-a-wave-of-lawsuits", "relevance": 2, "topics": ["legal"], "frames": {"individual": 3}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2027-01-01T20:39:58Z"}
+{"id": "20270102-thinking-ai-is-a-person-isn-t-just-weird-it-s-ri", "relevance": 2, "topics": ["other"], "frames": {"neutral": 2}, "coder": "llm-claude-sonnet-5-5", "rubric": "rubric-v2", "at": "2027-01-02T02:49:10Z"}
